@@ -1,3 +1,5 @@
+This project is a Fire and Security Alarm Monitoring System (FASAM) coded in the Ada object-oriented programming language.
+
 # Introduction
 
 When developing a Prototype utilising Rapid Software Development, it is first important to explore the method used for the development: Agile. Agile is a Rapid Software Development method in which has 3 key elements: The customer is directly involved in the testing and development. Incremental development in which includes incremental delivery where each requirement is implemented separately and tested individually, and the final element is to maintain the simplicity of code to avoid complexity when implementing changes to the application. It is important when using Rapid Software Development to keep detailed specification to a minimum and functionality of the software takes priority over the quality of the software.
