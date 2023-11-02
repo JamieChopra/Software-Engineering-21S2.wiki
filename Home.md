@@ -1,4 +1,8 @@
+# Abstract
+
 This project is a Fire and Security Alarm Monitoring System (FASAM) coded in the Ada object-oriented programming language.
+
+To run the application download [this folder](https://github.com/JamieChopra/Software-Engineering-21S2/tree/main/SOFTENG2) and run [start_up.exe](https://github.com/JamieChopra/Software-Engineering-21S2/blob/main/SOFTENG2/SoftEng/start_up.exe)
 
 # Introduction
 
