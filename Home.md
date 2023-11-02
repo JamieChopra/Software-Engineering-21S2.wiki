@@ -50,6 +50,8 @@ The application can be improved upon by the implementation of a more user-friend
 
 Another issue with the application that can be improved upon is the notification that a fire has been identified, as currently it is presented by a change in numbers (from 0 to 1), however a more visually representable notification such as a pop-up would make the application easier to use, however this is out of the scope for a Rapid Software Development task as they focus mainly on the operability of an application as opposed to its user-friendliness. 
 
+# Evaluation
+
 Overall, this report has explored the fundamentals of Rapid Software Development, defining each stage. It started by establishing objectives and the process of elicitation and validation between a client and development team to create an application that suits the clients’ requirements, whilst upholding the simplicity and operational processes of Rapid Software Development.
 
 It then defined the role of prototyping and the creation of throw-away applications in order to identify the best route for development of the application, prototyping was also discussed through test-first development process in which a prototype is created based on a series of tests that fulfil the clients’ requirements.
